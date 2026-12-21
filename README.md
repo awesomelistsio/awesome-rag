@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [TruLens](https://github.com/truera/trulens) – Evaluation and monitoring for RAG pipelines.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) – Open-source LLM observability and RAG evaluation toolkit.
 - [LangChain Evaluators](https://python.langchain.com/docs/guides/evaluation/) – Built-in evaluators for RAG, retrieval, and chain performance.
+- [LlamaIndex NeoMundi integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/llamaindex) – Attaches retrieved nodes to LlamaIndex response measurements for RAG evaluation.
 
 ## Examples
 
